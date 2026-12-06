@@ -10,6 +10,16 @@ The site presents my work and interests across:
 - Artificial intelligence
 - Software engineering leadership
 - Cloud and IoT
+- Search engine and social profile discovery
+
+## Features
+
+- Responsive desktop and mobile layout
+- Accessible navigation and keyboard focus states
+- LinkedIn, GitHub, and Calendly links
+- Open Graph and Twitter card metadata
+- Person structured data for SEO
+- Custom SVG favicon
 
 ## Links
 
